@@ -1,13 +1,20 @@
 {
   "landnod_focus": {
     "name": "Landnod Focus Filter",
-    "version": "1.0.0",
-    "file": "landnod_focus-1.0.0.zip",
+    "version": "1.0.1",
+    "file": "landnod_focus-1.0.1.zip",
+    "package": "landnod_focus",
+    "experimental": false,
+    "deprecated": false,
+    "qgis_minimum_version": "4.0",
+    "qgis_maximum_version": "4.99",
     "repository": "landnod-qgis-focus",
-    "source_sha": "9ef0d4c6aaff7bb8fa8b34688be58aba968c0057",
-    "sha256": "b66146ed27ba31f6938617063c15b1d372b77fd1b83bdbcd5064047577dc61af",
-    "description": "Landnod Focus Filter for QGIS 4; Slovak interface.",
-    "download_url": "https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_focus-v1.0.0/landnod_focus-1.0.0.zip"
+    "source_sha": "cbf4f15bfb28e58163020c01412ded55a1ead739",
+    "sha256": "2a8802bc729a7d2082c7c7667460f9fbf94362916dc638a1bfff90d9f5fa9792",
+    "description": "Focuses all job layers of a Landnod project on selected jobs and phases.",
+    "about": "Filters every PostgreSQL layer with an id_zakazky field to the selected jobs (10_1_hranice_zakazky) and construction phases, optionally hiding existing, removed or hidden objects, keeps the layers' own filters and zooms to the selection. New features get the active job as default id_zakazky. Slovak interface.",
+    "icon": "icons/landnod_focus.svg",
+    "download_url": "https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_focus-v1.0.1/landnod_focus-1.0.1.zip"
   },
   "landnod_polygonizer": {
     "name": "Landnod Polygonizer",

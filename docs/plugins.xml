@@ -1,17 +1,18 @@
 <?xml version='1.0' encoding='utf-8'?>
 <plugins>
-  <pyqgis_plugin name="Landnod Focus Filter" version="1.0.0">
-    <description>Landnod Focus Filter for QGIS 4; Slovak interface.</description>
-    <about>Landnod Focus Filter for QGIS 4; Slovak interface.</about>
+  <pyqgis_plugin name="Landnod Focus Filter" version="1.0.1">
+    <description>Focuses all job layers of a Landnod project on selected jobs and phases.</description>
+    <about>Filters every PostgreSQL layer with an id_zakazky field to the selected jobs (10_1_hranice_zakazky) and construction phases, optionally hiding existing, removed or hidden objects, keeps the layers' own filters and zooms to the selection. New features get the active job as default id_zakazky. Slovak interface.</about>
     <qgis_minimum_version>4.0</qgis_minimum_version>
     <qgis_maximum_version>4.99</qgis_maximum_version>
     <file_name>landnod_focus.zip</file_name>
-    <download_url>https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_focus-v1.0.0/landnod_focus-1.0.0.zip</download_url>
+    <download_url>https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_focus-v1.0.1/landnod_focus-1.0.1.zip</download_url>
     <author_name>Landnod</author_name>
     <homepage>https://landnod-dev.github.io/landnod-qgis-plugin-repository/</homepage>
-    <repository>https://github.com/landnod-dev/landnod-qgis-focus</repository>
+    <repository>https://github.com/landnod-dev/landnod-qgis-plugin-repository</repository>
     <experimental>False</experimental>
     <deprecated>False</deprecated>
+    <icon>https://landnod-dev.github.io/landnod-qgis-plugin-repository/icons/landnod_focus.svg</icon>
   </pyqgis_plugin>
   <pyqgis_plugin name="Landnod Share Layer Styles" version="1.0.0">
     <description>Landnod Share Layer Styles for QGIS 4; Slovak interface.</description>
@@ -22,7 +23,7 @@
     <download_url>https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_layer_styles-v1.0.0/landnod_layer_styles-1.0.0.zip</download_url>
     <author_name>Landnod</author_name>
     <homepage>https://landnod-dev.github.io/landnod-qgis-plugin-repository/</homepage>
-    <repository>https://github.com/landnod-dev/landnod-qgis-layer-styles</repository>
+    <repository>https://github.com/landnod-dev/landnod-qgis-plugin-repository</repository>
     <experimental>False</experimental>
     <deprecated>False</deprecated>
   </pyqgis_plugin>
@@ -35,7 +36,7 @@
     <download_url>https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_plotline-v1.0.0/landnod_plotline-1.0.0.zip</download_url>
     <author_name>Landnod</author_name>
     <homepage>https://landnod-dev.github.io/landnod-qgis-plugin-repository/</homepage>
-    <repository>https://github.com/landnod-dev/landnod-qgis-cadastre</repository>
+    <repository>https://github.com/landnod-dev/landnod-qgis-plugin-repository</repository>
     <experimental>False</experimental>
     <deprecated>False</deprecated>
   </pyqgis_plugin>
@@ -48,7 +49,7 @@
     <download_url>https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_polygonizer-v1.0.0/landnod_polygonizer-1.0.0.zip</download_url>
     <author_name>Landnod</author_name>
     <homepage>https://landnod-dev.github.io/landnod-qgis-plugin-repository/</homepage>
-    <repository>https://github.com/landnod-dev/landnod-qgis-polygonizer</repository>
+    <repository>https://github.com/landnod-dev/landnod-qgis-plugin-repository</repository>
     <experimental>False</experimental>
     <deprecated>False</deprecated>
   </pyqgis_plugin>
@@ -61,7 +62,7 @@
     <download_url>https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_pricing_planning-v2.0.0/landnod_pricing_planning-2.0.0.zip</download_url>
     <author_name>Landnod</author_name>
     <homepage>https://landnod-dev.github.io/landnod-qgis-plugin-repository/</homepage>
-    <repository>https://github.com/landnod-dev/landnod-qgis-pricing-planning</repository>
+    <repository>https://github.com/landnod-dev/landnod-qgis-plugin-repository</repository>
     <experimental>False</experimental>
     <deprecated>False</deprecated>
   </pyqgis_plugin>
@@ -74,7 +75,7 @@
     <download_url>https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_terrain-v1.0.0/landnod_terrain-1.0.0.zip</download_url>
     <author_name>Landnod</author_name>
     <homepage>https://landnod-dev.github.io/landnod-qgis-plugin-repository/</homepage>
-    <repository>https://github.com/landnod-dev/landnod-qgis-terrain</repository>
+    <repository>https://github.com/landnod-dev/landnod-qgis-plugin-repository</repository>
     <experimental>False</experimental>
     <deprecated>False</deprecated>
   </pyqgis_plugin>
