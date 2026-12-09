@@ -27,18 +27,19 @@
     <experimental>False</experimental>
     <deprecated>False</deprecated>
   </pyqgis_plugin>
-  <pyqgis_plugin name="Landnod Plotline" version="1.0.0">
-    <description>Landnod Plotline for QGIS 4; Slovak interface.</description>
-    <about>Landnod Plotline for QGIS 4; Slovak interface.</about>
+  <pyqgis_plugin name="Landnod Plotline" version="1.0.1">
+    <description>Downloads cadastral parcels from the public Slovak INSPIRE service into the job cadastre layer.</description>
+    <about>Loads C and E register parcels for the active job (by job boundary, with neighbours, map extent, wider context or a manual parcel list) into the 10_9_kataster layer and can derive the job boundary from parcels. Data come from the public INSPIRE OGC API of ÚGKK SR, which provides no owners or ownership sheet numbers. Uses QGIS network and proxy settings. Slovak interface.</about>
     <qgis_minimum_version>4.0</qgis_minimum_version>
     <qgis_maximum_version>4.99</qgis_maximum_version>
     <file_name>landnod_plotline.zip</file_name>
-    <download_url>https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_plotline-v1.0.0/landnod_plotline-1.0.0.zip</download_url>
+    <download_url>https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_plotline-v1.0.1/landnod_plotline-1.0.1.zip</download_url>
     <author_name>Landnod</author_name>
     <homepage>https://landnod-dev.github.io/landnod-qgis-plugin-repository/</homepage>
     <repository>https://github.com/landnod-dev/landnod-qgis-plugin-repository</repository>
     <experimental>False</experimental>
     <deprecated>False</deprecated>
+    <icon>https://landnod-dev.github.io/landnod-qgis-plugin-repository/icons/landnod_plotline.svg</icon>
   </pyqgis_plugin>
   <pyqgis_plugin name="Landnod Polygonizer" version="1.0.0">
     <description>Landnod Polygonizer for QGIS 4; Slovak interface.</description>

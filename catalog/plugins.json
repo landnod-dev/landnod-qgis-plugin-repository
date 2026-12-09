@@ -28,13 +28,20 @@
   },
   "landnod_plotline": {
     "name": "Landnod Plotline",
-    "version": "1.0.0",
-    "file": "landnod_plotline-1.0.0.zip",
+    "version": "1.0.1",
+    "file": "landnod_plotline-1.0.1.zip",
+    "package": "landnod_plotline",
+    "experimental": false,
+    "deprecated": false,
+    "qgis_minimum_version": "4.0",
+    "qgis_maximum_version": "4.99",
     "repository": "landnod-qgis-plotline",
-    "source_sha": "cbdbeb17ef9bbdc26c70460c80f42b79a9dec44c",
-    "sha256": "064d2a50dc00fe22281c93588d3c948e0ea039bff1d06a00c0230c500eacb227",
-    "description": "Landnod Plotline for QGIS 4; Slovak interface.",
-    "download_url": "https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_plotline-v1.0.0/landnod_plotline-1.0.0.zip"
+    "source_sha": "359af36f0af5333c768434cf88be7013b56bca8b",
+    "sha256": "1533f14a795f4f70e74632f23c4726a257f17e1b7673515d8c0642b19de50215",
+    "description": "Downloads cadastral parcels from the public Slovak INSPIRE service into the job cadastre layer.",
+    "about": "Loads C and E register parcels for the active job (by job boundary, with neighbours, map extent, wider context or a manual parcel list) into the 10_9_kataster layer and can derive the job boundary from parcels. Data come from the public INSPIRE OGC API of ÚGKK SR, which provides no owners or ownership sheet numbers. Uses QGIS network and proxy settings. Slovak interface.",
+    "icon": "icons/landnod_plotline.svg",
+    "download_url": "https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_plotline-v1.0.1/landnod_plotline-1.0.1.zip"
   },
   "landnod_terrain": {
     "name": "Landnod Analyze Terrain",
