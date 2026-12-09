@@ -18,13 +18,20 @@
   },
   "landnod_polygonizer": {
     "name": "Landnod Polygonizer",
-    "version": "1.0.0",
-    "file": "landnod_polygonizer-1.0.0.zip",
+    "version": "1.0.1",
+    "file": "landnod_polygonizer-1.0.1.zip",
+    "package": "landnod_polygonizer",
+    "experimental": false,
+    "deprecated": false,
+    "qgis_minimum_version": "4.0",
+    "qgis_maximum_version": "4.99",
     "repository": "landnod-qgis-polygonizer",
-    "source_sha": "7839059879a9aae46f48c325b0dc74727f9fa7ac",
-    "sha256": "ae36efd5438eae010dc5d00ef8ef6a8e78f9656d243835567590bf0847840c83",
-    "description": "Landnod Polygonizer for QGIS 4; Slovak interface.",
-    "download_url": "https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_polygonizer-v1.0.0/landnod_polygonizer-1.0.0.zip"
+    "source_sha": "06b0e80a45f4626160ca4f4bc4be82f1b2542dcb",
+    "sha256": "349d9a8af7c5db26e5f0f6c59ba8d3a8fee6ca63644a02cb57847a487ebecb08",
+    "description": "Converts selected points and lines into polygons in a chosen polygon layer.",
+    "about": "Turns selected point and line features into polygons sized by their symbology, a fixed size or an expression, optionally merged into one multipolygon, and adds them through the target layer's attribute form with job, phase, name and description copied. Slovak interface.",
+    "icon": "icons/landnod_polygonizer.svg",
+    "download_url": "https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_polygonizer-v1.0.1/landnod_polygonizer-1.0.1.zip"
   },
   "landnod_plotline": {
     "name": "Landnod Plotline",

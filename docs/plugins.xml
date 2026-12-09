@@ -42,18 +42,19 @@
     <deprecated>False</deprecated>
     <icon>https://landnod-dev.github.io/landnod-qgis-plugin-repository/icons/landnod_plotline.svg</icon>
   </pyqgis_plugin>
-  <pyqgis_plugin name="Landnod Polygonizer" version="1.0.0">
-    <description>Landnod Polygonizer for QGIS 4; Slovak interface.</description>
-    <about>Landnod Polygonizer for QGIS 4; Slovak interface.</about>
+  <pyqgis_plugin name="Landnod Polygonizer" version="1.0.1">
+    <description>Converts selected points and lines into polygons in a chosen polygon layer.</description>
+    <about>Turns selected point and line features into polygons sized by their symbology, a fixed size or an expression, optionally merged into one multipolygon, and adds them through the target layer's attribute form with job, phase, name and description copied. Slovak interface.</about>
     <qgis_minimum_version>4.0</qgis_minimum_version>
     <qgis_maximum_version>4.99</qgis_maximum_version>
     <file_name>landnod_polygonizer.zip</file_name>
-    <download_url>https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_polygonizer-v1.0.0/landnod_polygonizer-1.0.0.zip</download_url>
+    <download_url>https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_polygonizer-v1.0.1/landnod_polygonizer-1.0.1.zip</download_url>
     <author_name>Landnod</author_name>
     <homepage>https://landnod-dev.github.io/landnod-qgis-plugin-repository/</homepage>
     <repository>https://github.com/landnod-dev/landnod-qgis-plugin-repository</repository>
     <experimental>False</experimental>
     <deprecated>False</deprecated>
+    <icon>https://landnod-dev.github.io/landnod-qgis-plugin-repository/icons/landnod_polygonizer.svg</icon>
   </pyqgis_plugin>
   <pyqgis_plugin name="Landnod Pricing and Planning" version="2.0.0">
     <description>Landnod Pricing and Planning for QGIS 4; Slovak interface.</description>
