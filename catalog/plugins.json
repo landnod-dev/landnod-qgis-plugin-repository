@@ -23,7 +23,7 @@
     "name": "Landnod Plotline",
     "version": "1.0.0",
     "file": "landnod_plotline-1.0.0.zip",
-    "repository": "landnod-qgis-cadastre",
+    "repository": "landnod-qgis-plotline",
     "source_sha": "cbdbeb17ef9bbdc26c70460c80f42b79a9dec44c",
     "sha256": "064d2a50dc00fe22281c93588d3c948e0ea039bff1d06a00c0230c500eacb227",
     "description": "Landnod Plotline for QGIS 4; Slovak interface.",
