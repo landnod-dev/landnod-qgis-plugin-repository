@@ -1,5 +1,14 @@
 # Current distribution status
 
+## Installer catalogue correction — 2026-12-09
+
+All six XML entries now use the import package name plus `.zip` for `file_name`.
+QGIS derives its destination directory from this field before the first dot; versioned asset names
+previously produced incorrect directories such as `landnod_focus-1`.
+Release URLs, immutable assets, versions and SHA256 values are unchanged. Each public ZIP was downloaded,
+checksum-verified and extracted/copied using the directory identity derived by QGIS in disposable storage.
+The shared generator and regression test are corrected in landnod-automation.
+
 Updated 2026-11-24. Initial public publication is complete and verified.
 
 Public QGIS repository: https://landnod-dev.github.io/landnod-qgis-plugin-repository/plugins.xml

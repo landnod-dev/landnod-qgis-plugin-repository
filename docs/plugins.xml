@@ -5,7 +5,7 @@
     <about>Landnod Focus Filter for QGIS 4; Slovak interface.</about>
     <qgis_minimum_version>4.0</qgis_minimum_version>
     <qgis_maximum_version>4.99</qgis_maximum_version>
-    <file_name>landnod_focus-1.0.0.zip</file_name>
+    <file_name>landnod_focus.zip</file_name>
     <download_url>https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_focus-v1.0.0/landnod_focus-1.0.0.zip</download_url>
     <author_name>Landnod</author_name>
     <homepage>https://landnod-dev.github.io/landnod-qgis-plugin-repository/</homepage>
@@ -18,7 +18,7 @@
     <about>Landnod Share Layer Styles for QGIS 4; Slovak interface.</about>
     <qgis_minimum_version>4.0</qgis_minimum_version>
     <qgis_maximum_version>4.99</qgis_maximum_version>
-    <file_name>landnod_layer_styles-1.0.0.zip</file_name>
+    <file_name>landnod_layer_styles.zip</file_name>
     <download_url>https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_layer_styles-v1.0.0/landnod_layer_styles-1.0.0.zip</download_url>
     <author_name>Landnod</author_name>
     <homepage>https://landnod-dev.github.io/landnod-qgis-plugin-repository/</homepage>
@@ -31,7 +31,7 @@
     <about>Landnod Plotline for QGIS 4; Slovak interface.</about>
     <qgis_minimum_version>4.0</qgis_minimum_version>
     <qgis_maximum_version>4.99</qgis_maximum_version>
-    <file_name>landnod_plotline-1.0.0.zip</file_name>
+    <file_name>landnod_plotline.zip</file_name>
     <download_url>https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_plotline-v1.0.0/landnod_plotline-1.0.0.zip</download_url>
     <author_name>Landnod</author_name>
     <homepage>https://landnod-dev.github.io/landnod-qgis-plugin-repository/</homepage>
@@ -44,7 +44,7 @@
     <about>Landnod Polygonizer for QGIS 4; Slovak interface.</about>
     <qgis_minimum_version>4.0</qgis_minimum_version>
     <qgis_maximum_version>4.99</qgis_maximum_version>
-    <file_name>landnod_polygonizer-1.0.0.zip</file_name>
+    <file_name>landnod_polygonizer.zip</file_name>
     <download_url>https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_polygonizer-v1.0.0/landnod_polygonizer-1.0.0.zip</download_url>
     <author_name>Landnod</author_name>
     <homepage>https://landnod-dev.github.io/landnod-qgis-plugin-repository/</homepage>
@@ -57,7 +57,7 @@
     <about>Landnod Pricing and Planning for QGIS 4; Slovak interface.</about>
     <qgis_minimum_version>4.0</qgis_minimum_version>
     <qgis_maximum_version>4.99</qgis_maximum_version>
-    <file_name>landnod_pricing_planning-2.0.0.zip</file_name>
+    <file_name>landnod_pricing_planning.zip</file_name>
     <download_url>https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_pricing_planning-v2.0.0/landnod_pricing_planning-2.0.0.zip</download_url>
     <author_name>Landnod</author_name>
     <homepage>https://landnod-dev.github.io/landnod-qgis-plugin-repository/</homepage>
@@ -70,7 +70,7 @@
     <about>Landnod Analyze Terrain for QGIS 4; Slovak interface.</about>
     <qgis_minimum_version>4.0</qgis_minimum_version>
     <qgis_maximum_version>4.99</qgis_maximum_version>
-    <file_name>landnod_terrain-1.0.0.zip</file_name>
+    <file_name>landnod_terrain.zip</file_name>
     <download_url>https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_terrain-v1.0.0/landnod_terrain-1.0.0.zip</download_url>
     <author_name>Landnod</author_name>
     <homepage>https://landnod-dev.github.io/landnod-qgis-plugin-repository/</homepage>
