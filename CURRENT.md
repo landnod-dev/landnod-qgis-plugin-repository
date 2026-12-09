@@ -6,7 +6,7 @@ Focus Filter, Analyze Terrain, Plotline, Share Layer Styles and Polygonizer are 
 Each exact source and extracted ZIP passed isolated QGIS 4.4.0 checks; published downloads and
 SHA256 values were verified before XML publication, followed by complete live-entry verification.
 The catalogue now includes descriptions, icons and correct installer identities for those entries.
-Pricing and Planning remains **2.0.0** pending its rollout decisions. Bloxcavator is not listed;
+Pricing and Planning is now **2.0.1**, verified after the approved T2/T3 data repairs. Bloxcavator is not listed;
 its experimental candidate still needs manual dev-game acceptance.
 Release source SHAs and checksums are recorded in `catalog/plugins.json`. Earlier notes below are historical.
 
