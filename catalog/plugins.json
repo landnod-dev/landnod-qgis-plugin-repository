@@ -86,12 +86,19 @@
   },
   "landnod_pricing_planning": {
     "name": "Landnod Pricing and Planning",
-    "version": "2.0.0",
-    "file": "landnod_pricing_planning-2.0.0.zip",
+    "version": "2.0.1",
+    "file": "landnod_pricing_planning-2.0.1.zip",
+    "package": "landnod_pricing_planning",
+    "experimental": false,
+    "deprecated": false,
+    "qgis_minimum_version": "4.0",
+    "qgis_maximum_version": "4.99",
     "repository": "landnod-qgis-pricing-planning",
-    "source_sha": "2ea384279f505efd9f8b677c299c1a0876a897b3",
-    "sha256": "451451f0341935222dd99df8cdceb9dbcc7a46d4a86820dddc9f4d6ad46d1fa9",
-    "description": "Landnod Pricing and Planning for QGIS 4; Slovak interface.",
-    "download_url": "https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_pricing_planning-v2.0.0/landnod_pricing_planning-2.0.0.zip"
+    "source_sha": "6b6e7329be0befdb64b93b2373fb77ac61d0be0e",
+    "sha256": "df7fc776eb4f736520fbd72c83cbbd4bdd5d445c632c197478b429f6ac67aa56",
+    "description": "Prices and plans landscaping jobs from map features: price tree, quotes, phases and exports.",
+    "about": "Builds the price tree of a job from its map features and the pricing_* PostgreSQL catalogue, prepares quotes with phases and construction groups, optional AI proposals with a user-provided key in QGIS Authentication Manager, and PDF/table exports. Uses the project's PostgreSQL connection. Slovak interface.",
+    "icon": "icons/landnod_pricing_planning.svg",
+    "download_url": "https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_pricing_planning-v2.0.1/landnod_pricing_planning-2.0.1.zip"
   }
 }

@@ -56,18 +56,19 @@
     <deprecated>False</deprecated>
     <icon>https://landnod-dev.github.io/landnod-qgis-plugin-repository/icons/landnod_polygonizer.svg</icon>
   </pyqgis_plugin>
-  <pyqgis_plugin name="Landnod Pricing and Planning" version="2.0.0">
-    <description>Landnod Pricing and Planning for QGIS 4; Slovak interface.</description>
-    <about>Landnod Pricing and Planning for QGIS 4; Slovak interface.</about>
+  <pyqgis_plugin name="Landnod Pricing and Planning" version="2.0.1">
+    <description>Prices and plans landscaping jobs from map features: price tree, quotes, phases and exports.</description>
+    <about>Builds the price tree of a job from its map features and the pricing_* PostgreSQL catalogue, prepares quotes with phases and construction groups, optional AI proposals with a user-provided key in QGIS Authentication Manager, and PDF/table exports. Uses the project's PostgreSQL connection. Slovak interface.</about>
     <qgis_minimum_version>4.0</qgis_minimum_version>
     <qgis_maximum_version>4.99</qgis_maximum_version>
     <file_name>landnod_pricing_planning.zip</file_name>
-    <download_url>https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_pricing_planning-v2.0.0/landnod_pricing_planning-2.0.0.zip</download_url>
+    <download_url>https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_pricing_planning-v2.0.1/landnod_pricing_planning-2.0.1.zip</download_url>
     <author_name>Landnod</author_name>
     <homepage>https://landnod-dev.github.io/landnod-qgis-plugin-repository/</homepage>
     <repository>https://github.com/landnod-dev/landnod-qgis-plugin-repository</repository>
     <experimental>False</experimental>
     <deprecated>False</deprecated>
+    <icon>https://landnod-dev.github.io/landnod-qgis-plugin-repository/icons/landnod_pricing_planning.svg</icon>
   </pyqgis_plugin>
   <pyqgis_plugin name="Landnod Analyze Terrain" version="1.0.1">
     <description>Terrain analyses (DMR clip, contours, slope, hillshade, TPI/TRI, D8 hydrology) for the selected job context.</description>
