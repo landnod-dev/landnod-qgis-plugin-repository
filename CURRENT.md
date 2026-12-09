@@ -1,5 +1,16 @@
 # Current distribution status
 
+## Verified public updates — 2026-12-09
+
+Focus Filter, Analyze Terrain, Plotline, Share Layer Styles and Polygonizer are now **1.0.1**.
+Each exact source and extracted ZIP passed isolated QGIS 4.4.0 checks; published downloads and
+SHA256 values were verified before XML publication, followed by complete live-entry verification.
+The catalogue now includes descriptions, icons and correct installer identities for those entries.
+Pricing and Planning remains **2.0.0** pending its rollout decisions. Bloxcavator is not listed;
+its experimental candidate still needs manual dev-game acceptance.
+Release source SHAs and checksums are recorded in `catalog/plugins.json`. Earlier notes below are historical.
+
+
 ## Plotline source rename — 2026-12-09
 
 The Plotline source repository is now `landnod-qgis-plotline` (GitHub rename; old URLs redirect).
