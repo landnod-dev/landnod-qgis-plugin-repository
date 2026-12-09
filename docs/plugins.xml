@@ -14,18 +14,19 @@
     <deprecated>False</deprecated>
     <icon>https://landnod-dev.github.io/landnod-qgis-plugin-repository/icons/landnod_focus.svg</icon>
   </pyqgis_plugin>
-  <pyqgis_plugin name="Landnod Share Layer Styles" version="1.0.0">
-    <description>Landnod Share Layer Styles for QGIS 4; Slovak interface.</description>
-    <about>Landnod Share Layer Styles for QGIS 4; Slovak interface.</about>
+  <pyqgis_plugin name="Landnod Share Layer Styles" version="1.0.1">
+    <description>Shares layer styles between colleagues through the PostGIS layer_styles table.</description>
+    <about>Compares the named styles of the project's PostGIS layers with public.layer_styles, offers synchronisation on project load and resolves conflicts in a review dialog. Transfers run in one database transaction with detection of concurrent changes; local recovery snapshots keep the latest 20 transfers. Uses the project's PostgreSQL connection (QGIS Authentication Manager). Slovak interface.</about>
     <qgis_minimum_version>4.0</qgis_minimum_version>
     <qgis_maximum_version>4.99</qgis_maximum_version>
     <file_name>landnod_layer_styles.zip</file_name>
-    <download_url>https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_layer_styles-v1.0.0/landnod_layer_styles-1.0.0.zip</download_url>
+    <download_url>https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_layer_styles-v1.0.1/landnod_layer_styles-1.0.1.zip</download_url>
     <author_name>Landnod</author_name>
     <homepage>https://landnod-dev.github.io/landnod-qgis-plugin-repository/</homepage>
     <repository>https://github.com/landnod-dev/landnod-qgis-plugin-repository</repository>
     <experimental>False</experimental>
     <deprecated>False</deprecated>
+    <icon>https://landnod-dev.github.io/landnod-qgis-plugin-repository/icons/landnod_layer_styles.svg</icon>
   </pyqgis_plugin>
   <pyqgis_plugin name="Landnod Plotline" version="1.0.1">
     <description>Downloads cadastral parcels from the public Slovak INSPIRE service into the job cadastre layer.</description>
