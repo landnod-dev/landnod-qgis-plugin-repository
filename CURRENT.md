@@ -1,5 +1,15 @@
 # Current distribution status
 
+## Verified coordinated release — 2026-12-10
+
+Public Focus, Terrain, Share Layer Styles and Pricing **1.1.1** are uploaded and verified:
+exact published source, isolated source tests, extracted-ZIP lifecycle and anonymous SHA256,
+followed by complete live Pages XML verification. Plotline/Polygonizer stay at 1.0.1.
+Pricing is `experimental=True`, its GitHub Release is a prerelease, and its runtime,
+installer description, release notes and landing page explicitly warn that it is still in development,
+very experimental and incomplete. Replacing previously numbered Pricing 2.0.1 requires manual install.
+Coordinated project and full acceptance record: private `landnod-qgis/docs/release-1.1.1-20261210.md`.
+
 ## Verified public updates — 2026-12-09
 
 Focus Filter, Analyze Terrain, Plotline, Share Layer Styles and Polygonizer are now **1.0.1**.
