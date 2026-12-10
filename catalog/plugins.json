@@ -86,19 +86,19 @@
   },
   "landnod_pricing_planning": {
     "name": "Landnod Pricing and Planning",
-    "version": "2.0.1",
-    "file": "landnod_pricing_planning-2.0.1.zip",
+    "version": "1.1.1",
+    "file": "landnod_pricing_planning-1.1.1.zip",
     "package": "landnod_pricing_planning",
-    "experimental": false,
+    "experimental": true,
     "deprecated": false,
     "qgis_minimum_version": "4.0",
     "qgis_maximum_version": "4.99",
     "repository": "landnod-qgis-pricing-planning",
-    "source_sha": "6b6e7329be0befdb64b93b2373fb77ac61d0be0e",
-    "sha256": "df7fc776eb4f736520fbd72c83cbbd4bdd5d445c632c197478b429f6ac67aa56",
-    "description": "Prices and plans landscaping jobs from map features: price tree, quotes, phases and exports.",
-    "about": "Builds the price tree of a job from its map features and the pricing_* PostgreSQL catalogue, prepares quotes with phases and construction groups, optional AI proposals with a user-provided key in QGIS Authentication Manager, and PDF/table exports. Uses the project's PostgreSQL connection. Slovak interface.",
+    "source_sha": "14ffdb2b388d51d68e491c15660142b510dd6eb7",
+    "sha256": "10f829524583bc5906dd01dceae4c6895df98c56d17f94b48acc0ece70c089fa",
+    "description": "VERY EXPERIMENTAL, INCOMPLETE, STILL IN DEVELOPMENT. Prices and plans landscaping jobs from map features: price tree, quotes, phases and exports.",
+    "about": "VEĽMI EXPERIMENTÁLNY A NEDOKONČENÝ PLUGIN, STÁLE VO VÝVOJI. Builds the price tree of a job from its map features and the pricing_* PostgreSQL catalogue, prepares quotes with phases and construction groups, optional AI proposals with a user-provided key in QGIS Authentication Manager, and PDF/table exports. Uses the project's PostgreSQL connection. Slovak interface.",
     "icon": "icons/landnod_pricing_planning.svg",
-    "download_url": "https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_pricing_planning-v2.0.1/landnod_pricing_planning-2.0.1.zip"
+    "download_url": "https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_pricing_planning-v1.1.1/landnod_pricing_planning-1.1.1.zip"
   }
 }
