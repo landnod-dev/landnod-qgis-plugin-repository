@@ -69,20 +69,20 @@
   },
   "landnod_layer_styles": {
     "name": "Landnod Share Layer Styles",
-    "version": "1.0.1",
-    "file": "landnod_layer_styles-1.0.1.zip",
+    "version": "1.1.1",
+    "file": "landnod_layer_styles-1.1.1.zip",
     "package": "landnod_layer_styles",
     "experimental": false,
     "deprecated": false,
     "qgis_minimum_version": "4.0",
     "qgis_maximum_version": "4.99",
     "repository": "landnod-qgis-layer-styles",
-    "source_sha": "2e9acd3e9e3a40614ecfbafb0b1b14fd07b3cc8d",
-    "sha256": "f61c5e6c50e1b75957cae09325cdb598dc23256a08ebb48d0e79ded158168d6f",
+    "source_sha": "5278637801bb16bd038ff8903b3286ac33f15315",
+    "sha256": "c68104e0f960f211f529fb438057753bdedfc270e924244af26fc7e3d8495304",
     "description": "Shares layer styles between colleagues through the PostGIS layer_styles table.",
-    "about": "Compares the named styles of the project's PostGIS layers with public.layer_styles, offers synchronisation on project load and resolves conflicts in a review dialog. Transfers run in one database transaction with detection of concurrent changes; local recovery snapshots keep the latest 20 transfers. Uses the project's PostgreSQL connection (QGIS Authentication Manager). Slovak interface.",
+    "about": "Compares named PostGIS styles with public.layer_styles and offers sync on project load/save with conflict review.\nEach connection commits separately with concurrent-change detection; earlier commits remain if a later connection fails.\nHistory travels with the project; content digests reduce repeat reads. Keeps the latest 20 recovery snapshots. Uses project connections and QGIS Authentication Manager. Slovak interface.",
     "icon": "icons/landnod_layer_styles.svg",
-    "download_url": "https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_layer_styles-v1.0.1/landnod_layer_styles-1.0.1.zip"
+    "download_url": "https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_layer_styles-v1.1.1/landnod_layer_styles-1.1.1.zip"
   },
   "landnod_pricing_planning": {
     "name": "Landnod Pricing and Planning",
