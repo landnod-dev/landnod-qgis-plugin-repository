@@ -72,13 +72,13 @@ History travels with the project; content digests reduce repeat reads. Keeps the
     <deprecated>False</deprecated>
     <icon>https://landnod-dev.github.io/landnod-qgis-plugin-repository/icons/landnod_pricing_planning.svg</icon>
   </pyqgis_plugin>
-  <pyqgis_plugin name="Landnod Analyze Terrain" version="1.1.1">
+  <pyqgis_plugin name="Landnod Analyze Terrain" version="1.1.2">
     <description>Terrain analyses of the active Focus job: online DMR 5.0, contours, slope classes, aspect, hillshade, TPI, TWI, D8 drainage, earthworks, statistics and profiles.</description>
     <about>For the job selected in Landnod Focus, downloads DMR 5.0 from the ÚGKK service (heights converted to Bpv; a local DMR is the backup) and computes contours, slope classes, aspect, multidirectional hillshade, TPI, TWI, a D8 drainage network with outlets and earthworks against an imported design DMR. Rasters are one overwritten set of compressed COG files in the job folder (gis/teren); contours, drainage, culverts and forced outlets are PostGIS rows with id_zakazky; settings, statistics and a one-item-per-line summary are stored on the job's wider context so any user can reproduce the analyses. Terrain profiles along any picked line export to SVG/PNG. Advanced mode shows each analysis as a chain of steps with editable arguments. Slovak interface.</about>
     <qgis_minimum_version>4.0</qgis_minimum_version>
     <qgis_maximum_version>4.99</qgis_maximum_version>
     <file_name>landnod_terrain.zip</file_name>
-    <download_url>https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_terrain-v1.1.1/landnod_terrain-1.1.1.zip</download_url>
+    <download_url>https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_terrain-v1.1.2/landnod_terrain-1.1.2.zip</download_url>
     <author_name>Landnod</author_name>
     <homepage>https://landnod-dev.github.io/landnod-qgis-plugin-repository/</homepage>
     <repository>https://github.com/landnod-dev/landnod-qgis-plugin-repository</repository>
