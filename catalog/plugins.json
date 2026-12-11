@@ -35,20 +35,20 @@
   },
   "landnod_plotline": {
     "name": "Landnod Plotline",
-    "version": "1.0.1",
-    "file": "landnod_plotline-1.0.1.zip",
+    "version": "1.0.2",
+    "file": "landnod_plotline-1.0.2.zip",
     "package": "landnod_plotline",
     "experimental": false,
     "deprecated": false,
     "qgis_minimum_version": "4.0",
     "qgis_maximum_version": "4.99",
     "repository": "landnod-qgis-plotline",
-    "source_sha": "359af36f0af5333c768434cf88be7013b56bca8b",
-    "sha256": "1533f14a795f4f70e74632f23c4726a257f17e1b7673515d8c0642b19de50215",
+    "source_sha": "98551df55a7d2dbf908f2f25228a4446a113f4cc",
+    "sha256": "0360edf2e8eb9185f8ea03befbff28f602215be0378a0fa9beda49bab6c1d5d2",
     "description": "Downloads cadastral parcels from the public Slovak INSPIRE service into the job cadastre layer.",
     "about": "Loads C and E register parcels for the active job (by job boundary, with neighbours, map extent, wider context or a manual parcel list) into the 10_9_kataster layer and can derive the job boundary from parcels. Data come from the public INSPIRE OGC API of ÚGKK SR, which provides no owners or ownership sheet numbers. Uses QGIS network and proxy settings. Slovak interface.",
     "icon": "icons/landnod_plotline.svg",
-    "download_url": "https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_plotline-v1.0.1/landnod_plotline-1.0.1.zip"
+    "download_url": "https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_plotline-v1.0.2/landnod_plotline-1.0.2.zip"
   },
   "landnod_terrain": {
     "name": "Landnod Analyze Terrain",
