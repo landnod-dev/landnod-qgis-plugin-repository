@@ -1,5 +1,12 @@
 # Current distribution status
 
+## Návod pre pripojenie kolegov — 11. 12. 2026
+
+README doplnené o rozdiel medzi názvom QGIS pripojenia a PostgreSQL službou, Windows `%APPDATA%`,
+explicitný `PGSERVICEFILE`, reštart, test iba cez Service a diagnostiku cesty bez výpisu prístupov.
+Rovnaký návod je verejne dostupný v README distribučného katalógu. Dokumentačné publikovanie;
+bez zmeny projektu, pluginových ZIPov, katalógu/XML alebo databázy.
+
 ## Verified coordinated release — 2026-12-10
 
 Public Focus, Terrain, Share Layer Styles and Pricing **1.1.1** are uploaded and verified:
