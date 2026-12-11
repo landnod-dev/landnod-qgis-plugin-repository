@@ -2,10 +2,12 @@
 
 ## Návod pre pripojenie kolegov — 11. 12. 2026
 
-README doplnené o rozdiel medzi názvom QGIS pripojenia a PostgreSQL službou, Windows `%APPDATA%`,
-explicitný `PGSERVICEFILE`, reštart, test iba cez Service a diagnostiku cesty bez výpisu prístupov.
-Rovnaký návod je verejne dostupný v README distribučného katalógu. Dokumentačné publikovanie;
-bez zmeny projektu, pluginových ZIPov, katalógu/XML alebo databázy.
+README obsahuje postup od údajov správcu cez súbor služby, CA `root.crt`, `PGSERVICEFILE`, reštart,
+SSL `verify-full`, test/autentifikáciu a otvorenie projektu až po miestny koreň Focusu. Dopĺňa rozlíšenie
+DB/hlavného hesla QGIS, neplatných šablónových hodnôt, diagnostiku BOM/sekcie a tabuľku konkrétnych chýb.
+Rovnaký návod je verejne dostupný v README distribučného katalógu. Kontrolovaná syntax ukážok a odkazy;
+CA balík bol samostatne overený s reálnym cieľom cez TLS `verify-full` iba na čítanie. Celý Windows GUI
+postup sa tu nespúšťal. Dokumentačné publikovanie bez zmien projektu, ZIPov, katalógu/XML alebo DB.
 
 ## Verified coordinated release — 2026-12-10
 

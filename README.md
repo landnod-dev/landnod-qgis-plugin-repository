@@ -38,74 +38,154 @@ QGIS ho neponúkne ako automatickú aktualizáciu 2.0.1. Databázové údaje zos
 
 ## Nastavenie pripojenia `landnod`
 
-**Pripojenie pomenované `landnod` v Prehliadači QGIS a PostgreSQL služba `[landnod]` sú dve rôzne nastavenia.**
-Samotné pomenovanie a úspešný test pripojenia s ručne vyplneným hostom službu nevytvorí.
-Projekt používa `service='landnod'`; QGIS musí nájsť súbor služieb s touto presnou sekciou:
+Projekt používa PostgreSQL službu `landnod`. **Názov pripojenia v Prehliadači QGIS a služba `[landnod]` sú dve rôzne veci.**
+Samotné pomenovanie pripojenia `landnod` službu nevytvorí. Na novom počítači postupujte v poradí:
+**údaje od správcu → súbor služby → certifikáty → nastavenie QGIS → test a autentifikácia → otvorenie projektu**.
+
+### 1. Pripravte si údaje od správcu
+
+Potrebujete skutočnú adresu databázového servera, port, názov databázy a svoje databázové meno a heslo.
+Môžete použiť údaje z vlastného funkčného PostgreSQL pripojenia. Prihlasovacie údaje vám pridelí správca;
+inštalácia pluginov sama databázový prístup nevytvorí.
+
+### 2. Windows: vytvorte súbor služby
+
+Stlačte **Win + R**, zadajte `%APPDATA%` a potvrďte Enter. Otvorí sa približne
+`C:\Users\Peter\AppData\Roaming` (meno používateľa bude vaše). Vytvorte v ňom priečinok `postgresql`
+a doň uložte súbor **`pg_service.conf`** s touto šablónou:
 
 ```ini
 [landnod]
-host=<server od správcu>
+host=SERVER_OD_SPRAVCU
 port=5432
 dbname=landnod
-user=<vlastné prihlasovacie meno>
+user=VLASTNE_DB_MENO
 sslmode=verify-full
 ```
 
-Nahraďte ukážkové hodnoty údajmi od správcu; použite rovnaký host, port a používateľa ako vo funkčnom pripojení.
-Heslo nie je súčasťou projektu ani tohto návodu. Pri `verify-full` treba aj dôveryhodný koreňový certifikát;
-ak ho poskytne správca, nastavte `sslrootcert=` na jeho úplnú miestnu cestu. SSL overovanie nevypínajte.
+**Pred uložením nahraďte `SERVER_OD_SPRAVCU` a `VLASTNE_DB_MENO` skutočnými údajmi.**
+Zástupné texty ani znaky `< >` nie sú adresou servera alebo prihlasovacím menom. Port a databázu upravte,
+ak vám správca pridelil iné. Sekcia musí zostať presne `[landnod]`. **Heslo do tohto súboru nevkladajte**;
+QGIS si ho vypýta pri pripojení.
 
-### Windows: nastavenie `PGSERVICEFILE`
+V Poznámkovom bloku pri ukladaní vyberte **Všetky súbory**, aby nevznikol `pg_service.conf.txt`.
+Použite obyčajný text UTF-8 bez BOM, ideálne s koncami riadkov LF (Unix).
+Ak už máte `.pg_service.conf` s úvodnou bodkou, môžete ho ponechať; v kroku 4 použite jeho presný skutočný názov.
 
-1. Stlačte **Win + R**, zadajte `%APPDATA%` a potvrďte Enter. Otvorí sa približne
-   `C:\Users\Peter\AppData\Roaming` (meno používateľa bude vaše).
-2. Vytvorte v ňom priečinok `postgresql` a doň uložte vyššie uvedený obsah ako `pg_service.conf`.
-   V Poznámkovom bloku vyberte typ **Všetky súbory**, aby nevznikol `pg_service.conf.txt`.
-   Použite obyčajný text UTF-8 bez BOM, ideálne s koncami riadkov LF (Unix).
-   Ak už máte súbor `.pg_service.conf` s úvodnou bodkou, môžete ho ponechať; v ďalšom kroku zadajte jeho skutočný názov.
-3. V QGIS otvorte **Nastavenia → Možnosti → Systém → Prostredie** a zapnite **Používať vlastné premenné prostredia**.
-   Pridajte riadok:
+### 3. Windows: doplňte certifikáty pre SSL
 
-   | Nastavenie | Hodnota |
-   | --- | --- |
-   | Spôsob použitia | Prepísať / Overwrite |
-   | Premenná | `PGSERVICEFILE` |
-   | Hodnota | `C:\Users\Peter\AppData\Roaming\postgresql\pg_service.conf` |
+Pre `verify-full` musí klient dôverovať certifikátu servera. Stiahnite verejný
+[balík certifikátov Mozilla — cacert.pem](https://curl.se/ca/cacert.pem)
+a uložte ho do toho istého priečinka `%APPDATA%\postgresql` s presným názvom **`root.crt`**.
+Obsah stiahnutého súboru neupravujte. Nejde o osobný klientsky certifikát ani privátny kľúč.
 
-   Zadajte **skutočnú úplnú cestu k súboru**, nie k priečinku, bez úvodzoviek a bez zástupného `%APPDATA%`.
-   Ak sa súbor volá `.pg_service.conf`, úvodná bodka musí byť aj v tejto ceste.
-4. Potvrďte nastavenia, **úplne zatvorte všetky okná QGIS a znovu ho spustite**.
-   Pri ceste obsahujúcej diakritiku, ktorá v QGIS nefunguje, nastavte tú istú používateľskú premennú
-   `PGSERVICEFILE` priamo vo Windows: vyhľadajte **Upraviť premenné prostredia pre vaše konto**, pridajte názov
-   a úplnú cestu, potom QGIS znova spustite. Záznam pre túto premennú vo vlastnom prostredí QGIS vtedy vypnite,
-   aby neprepisoval systémovú hodnotu.
-5. Vytvorte alebo upravte pripojenie PostgreSQL v QGIS. Do poľa **Služba / Service** napíšte `landnod`
-   bez hranatých zátvoriek; host, port a databázu nechajte nevyplnené. Spustite **Test pripojenia**.
-   Takto overíte práve službu používanú projektom. Potom otvorte `landnod.qgz`.
+Výsledok vo Windows má vyzerať takto:
 
-Projekt sa na každom počítači nemusí prepisovať ani ručne prepájať po vrstvách. Miestny súbor určuje pripojenie všetkých jeho vrstiev.
+```text
+C:\Users\Peter\AppData\Roaming\postgresql\
+    pg_service.conf
+    root.crt
+```
+
+Názvy overte so zobrazenými príponami súborov; nesmú končiť napríklad `.txt` alebo `root.crt.pem`.
+`root.crt` je predvolené umiestnenie CA súboru pre PostgreSQL vo Windows, preto pri tejto ceste netreba
+pridávať `sslrootcert=`. Ak už máte `sslrootcert=` v súbore služby alebo `PGSSLROOTCERT` v prostredí,
+musí odkazovať na skutočný súbor s certifikátmi. Pri inom umiestnení použite úplnú cestu k stiahnutému súboru.
+Ponechajte **`sslmode=verify-full`**. Ak správca pre inú databázu určí vlastnú certifikačnú autoritu,
+použite ním dodaný CA súbor.
+
+### 4. Windows: nastavte cestu k službe v QGIS a reštartujte ho
+
+V QGIS otvorte **Nastavenia → Možnosti → Systém → Prostredie**, zapnite
+**Používať vlastné premenné prostredia** a pridajte:
+
+| Nastavenie | Hodnota |
+| --- | --- |
+| Spôsob použitia | Prepísať / Overwrite |
+| Premenná | `PGSERVICEFILE` |
+| Hodnota | `C:\Users\Peter\AppData\Roaming\postgresql\pg_service.conf` |
+
+Zadajte **skutočnú úplnú cestu k súboru**, s vlastným menom používateľa, nie cestu k priečinku.
+Nepoužívajte úvodzovky ani zástupné `%APPDATA%`. Ak sa súbor volá `.pg_service.conf`, úvodná bodka musí byť aj v ceste.
+Potvrďte nastavenia, **úplne zatvorte všetky okná QGIS a znovu ho spustite**.
+
+Ak cesta obsahuje diakritiku a vlastné prostredie QGIS ju nespracuje správne, nastavte používateľskú
+premennú `PGSERVICEFILE` priamo vo Windows: vyhľadajte **Upraviť premenné prostredia pre vaše konto**,
+pridajte premennú s úplnou cestou a QGIS znova spustite. Záznam pre túto premennú vo vlastnom prostredí QGIS
+vtedy vypnite, aby neprepisoval systémovú hodnotu.
+
+### 5. Otestujte službu a prihláste sa
+
+V QGIS vytvorte alebo upravte pripojenie PostgreSQL:
+
+| Pole | Nastavenie |
+| --- | --- |
+| Názov / Name | Ľubovoľný, napríklad `Landnod` |
+| Služba / Service | `landnod` bez hranatých zátvoriek |
+| Host | Nevyplnený; použije sa súbor služby |
+| Databáza / Database | Nevyplnená; použije sa súbor služby |
+| Port | Podľa súboru služby; obvykle `5432` |
+| SSL mode | **`verify-full`**, aby nastavenie dialógu neprepísalo službu slabším režimom |
+
+Kliknite na **Test pripojenia**. Ak QGIS žiada meno a heslo k PostgreSQL, zadajte svoje **databázové** prístupy.
+Heslo nie je v projekte ani v tomto návode. Bez jeho uloženia ho QGIS môže žiadať opakovane, aj po reštarte.
+Pre šifrované uloženie slúži **QGIS Authentication Manager**; jeho **hlavné heslo QGIS** odomyká miestne úložisko
+prístupov a je odlišné od databázového hesla. Samotné uloženie poverení do pomenovaného pripojenia nezmení
+prenosný projekt, ktorý používa iba službu; overte preto aj otvorenie projektu po reštarte.
+
+**Samotné okno „Enter Credentials“ ešte nepotvrdzuje úspešné spojenie.** Prečítajte aj chybu zobrazenú pod
+poľami mena a hesla. Pri chybe servera alebo certifikátu prihlasovacie údaje nevyriešia príčinu;
+použite príslušný riadok diagnostiky nižšie. Pokračujte, až keď test oznámi úspech.
+
+### 6. Otvorte projekt a nastavte miestne priečinky
+
+Otvorte stiahnutý [projekt landnod.qgz](https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/qgis-project-v1.1.3/landnod.qgz).
+Ak si QGIS vypýta databázové heslo aj pri otváraní projektu, použite rovnaké vlastné prístupy.
+Projekt už obsahuje `service='landnod'`; nemusíte ho ručne prepájať po jednotlivých vrstvách.
+V nastaveniach **Focus → Nastavenia** vyberte vlastný miestny koreň priečinkov zákaziek.
+Externé rastre a ostatné zákazkové súbory musia byť dostupné aj na tomto počítači; samotný projekt ich nesťahuje.
 
 ### Linux a macOS
 
-Použite `~/.pg_service.conf` so sekciou `[landnod]` (vrátane prístupu k súboru z prípadného Flatpaku).
-Ak súbor QGIS nenájde alebo ho máte inde, nastavte `PGSERVICEFILE` na jeho úplnú cestu rovnakým spôsobom
-v prostredí QGIS a aplikáciu reštartujte. V pripojení testujte pole **Služba: `landnod`**.
+Rovnakú sekciu `[landnod]` uložte do **`~/.pg_service.conf`**. CA balík môžete uložiť do
+**`~/.postgresql/root.crt`** (priečinok `.postgresql` podľa potreby vytvorte), prípadne nastavte `sslrootcert=`
+na jeho úplnú miestnu cestu. Súbor služby a CA súbor majú teda odlišné umiestnenie.
+Pri Flatpaku musia byť oba súbory dostupné zo sandboxu QGIS. Ak sa služba nenájde alebo súbor máte inde,
+nastavte `PGSERVICEFILE` na jeho úplnú cestu a QGIS reštartujte. Potom vykonajte kroky 5 a 6.
 
-### Ak stále vidíte „definition of service 'landnod' not found“
+### Diagnostika podľa presného hlásenia
 
-Táto chyba sa týka nájdenia definície služby. Skontrolujte presné `[landnod]`, skutočný názov súboru
-bez prípony `.txt`, úplnú cestu v `PGSERVICEFILE`, textové kódovanie a reštart QGIS.
-V QGIS otvorte **Pluginy → Konzola Pythonu** a postupne spustite:
+| Hlásenie / stav | Čo overiť |
+| --- | --- |
+| `definition of service 'landnod' not found` | Cesta `PGSERVICEFILE`, presný názov súboru, sekcia `[landnod]`, kódovanie bez BOM a reštart QGIS. Samotný názov pripojenia v Prehliadači nestačí. |
+| `could not translate host name` | V `host=` musí byť skutočná adresa servera od správcu. Nesmie tam zostať `<server>` ani `SERVER_OD_SPRAVCU`; pri skutočnej adrese overte DNS a sieť. |
+| `root certificate file ... does not exist` | Uložte stiahnutý CA balík ako `%APPDATA%\postgresql\root.crt` alebo opravte explicitnú cestu `sslrootcert` / `PGSSLROOTCERT`. Heslo tento problém nevyrieši. |
+| `certificate verify failed` / nezhoda mena certifikátu | Skontrolujte CA súbor a presnú adresu servera od správcu. Pre `verify-full` používajte správne DNS meno servera; TLS overovanie nevypínajte. |
+| `password authentication failed` | Overte vlastné databázové meno a heslo, prípadne pridelený prístup u správcu. Hlavné heslo QGIS nie je databázové heslo. |
+| `connection refused` / časový limit | Overte host, port, sieť a dostupnosť servera. |
+| Test služby uspeje, ale projekt zlyhá | Po reštarte otvorte aktuálny `landnod.qgz` v rovnakom QGIS profile a pošlite celé hlásenie projektu. Úspech pripojenia s ručne vyplneným hostom ešte neoveruje službu projektu. |
+
+Ak treba overiť cestu, sekciu a kódovanie, v QGIS otvorte **Pluginy → Konzola Pythonu** a postupne spustite:
 
 ```python
 import os
-print(os.environ.get("PGSERVICEFILE"))
-print(os.path.isfile(os.environ.get("PGSERVICEFILE", "")))
+from pathlib import Path
+p = os.environ.get("PGSERVICEFILE", "")
+path = Path(p)
+exists = bool(p) and path.is_file()
+print("Cesta:", repr(p))
+print("Súbor existuje:", exists)
+data = path.read_bytes() if exists else b""
+print("Sekcia landnod:", any(line.strip() == b"[landnod]" for line in data.splitlines()))
+print("Obsahuje BOM:", data.startswith((b"\xef\xbb\xbf", b"\xff\xfe", b"\xfe\xff")))
 ```
 
-Prvý výpis musí byť nastavená úplná cesta a druhý `True`. Pri `None` alebo `False` ešte nie je cesta dostupná
-spustenému QGIS. Kód nevypisuje obsah súboru ani heslá. Ak je výsledok `True`, overte obsah sekcie a uloženie bez BOM.
-Ak sa hlásenie zmení na chybu hesla, certifikátu alebo spojenia so serverom, služba sa už našla a treba riešiť túto novú chybu.
+Po explicitnom nastavení `PGSERVICEFILE` je očakávaný výstup: úplná cesta, **`Súbor existuje: True`**,
+**`Sekcia landnod: True`**, **`Obsahuje BOM: False`**. Na Linuxe/macOS môže predvolený súbor fungovať aj bez
+tejto premennej. Kód vypisuje iba cestu a kontrolné výsledky, **nie obsah súboru alebo heslo**.
+Aj pri správnych výsledkoch pošlite **celé aktuálne chybové hlásenie**; samotné `True` neoveruje DNS, TLS ani autentifikáciu.
 
 Podklady: [QGIS — PostgreSQL Service connection file](https://docs.qgis.org/4.4/en/docs/user_manual/managing_data_source/opening_data.html),
-[PostgreSQL — Connection service file](https://www.postgresql.org/docs/18/libpq-pgservice.html).
+[PostgreSQL — Connection service file](https://www.postgresql.org/docs/18/libpq-pgservice.html),
+[PostgreSQL — SSL support](https://www.postgresql.org/docs/18/libpq-ssl.html),
+[Mozilla CA balík od curl](https://curl.se/docs/caextract.html).
