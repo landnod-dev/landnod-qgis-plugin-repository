@@ -14,7 +14,7 @@
     <deprecated>False</deprecated>
     <icon>https://landnod-dev.github.io/landnod-qgis-plugin-repository/icons/landnod_focus.svg</icon>
   </pyqgis_plugin>
-  <pyqgis_plugin name="Landnod Share Layer Styles" version="1.1.1">
+  <pyqgis_plugin name="Landnod Share Layer Styles" version="1.1.2">
     <description>Shares layer styles between colleagues through the PostGIS layer_styles table.</description>
     <about>Compares named PostGIS styles with public.layer_styles and offers sync on project load/save with conflict review.
 Each connection commits separately with concurrent-change detection; earlier commits remain if a later connection fails.
@@ -22,7 +22,7 @@ History travels with the project; content digests reduce repeat reads. Keeps the
     <qgis_minimum_version>4.0</qgis_minimum_version>
     <qgis_maximum_version>4.99</qgis_maximum_version>
     <file_name>landnod_layer_styles.zip</file_name>
-    <download_url>https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_layer_styles-v1.1.1/landnod_layer_styles-1.1.1.zip</download_url>
+    <download_url>https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_layer_styles-v1.1.2/landnod_layer_styles-1.1.2.zip</download_url>
     <author_name>Landnod</author_name>
     <homepage>https://landnod-dev.github.io/landnod-qgis-plugin-repository/</homepage>
     <repository>https://github.com/landnod-dev/landnod-qgis-plugin-repository</repository>
