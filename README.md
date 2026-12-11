@@ -25,8 +25,10 @@ See [structure](docs/structure.md) and [current status](CURRENT.md). Updates are
 ## QGIS projekt a kompatibilné pluginy
 
 Focus Filter, Analyze Terrain a Share Layer Styles sú vydané ako **1.1.2**.
-Plotline a Polygonizer zostávajú **1.0.1**. Zostava je overovaná s QGIS 4.4 a projektom po GIS migráciách 047/048.
-Stiahnite [QGIS projekt landnod.qgz 1.1.3](https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/qgis-project-v1.1.3/landnod.qgz).
+Plotline je **1.0.2**, Polygonizer **1.0.1**. Zostava je overovaná s QGIS 4.4 a projektom po GIS migráciách 047/048.
+Stiahnite [QGIS projekt landnod.qgz 1.1.6](https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/qgis-project-v1.1.6/landnod.qgz).
+Písmo popisov je v premennej projektu `landnod_font` (Projekt > Vlastnosti > Premenné), predvolene `Libre Franklin`.
+Nainštalujte toto písmo, alebo premennú zmeňte na písmo, ktoré máte (napr. `Franklin Gothic Book`).
 Pred otvorením nastavte [pripojenie `landnod`](#nastavenie-pripojenia-landnod) podľa verejného návodu nižšie.
 Zdrojový [repozitár projektu](https://github.com/landnod-dev/landnod-qgis) je súkromný; na tento návod a stiahnutie vydania ho nepotrebujete.
 
@@ -139,7 +141,7 @@ použite príslušný riadok diagnostiky nižšie. Pokračujte, až keď test oz
 
 ### 6. Otvorte projekt a nastavte miestne priečinky
 
-Otvorte stiahnutý [projekt landnod.qgz](https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/qgis-project-v1.1.3/landnod.qgz).
+Otvorte stiahnutý [projekt landnod.qgz](https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/qgis-project-v1.1.6/landnod.qgz).
 Ak si QGIS vypýta databázové heslo aj pri otváraní projektu, použite rovnaké vlastné prístupy.
 Projekt už obsahuje `service='landnod'`; nemusíte ho ručne prepájať po jednotlivých vrstvách.
 V nastaveniach **Focus → Nastavenia** vyberte vlastný miestny koreň priečinkov zákaziek.
