@@ -1,5 +1,13 @@
 # Current distribution status
 
+## Projekt 1.1.7 — inštalácia a obnova — 11. 12. 2026
+
+Explicitné zadanie používateľa: samostatné Linux/Windows skripty publikované vedľa QGZ.
+Vydanie `qgis-project-v1.1.7` pridáva oba inštalátory; QGZ je bitovo rovnaký ako 1.1.6.
+Detekcia stavu/cesty, služba PostgreSQL s vlastnými údajmi, TLS verify-full, premenné,
+samostatný profil a spúšťač, latest stabilný projekt so SHA-256, záloha pracovného projektu/DB konfigurácie a rollback.
+Heslo sa predvolene neukladá. [Návod, testy a obmedzenia](docs/project-installers.md).
+
 ## Návod pre pripojenie kolegov — 11. 12. 2026
 
 README obsahuje postup od údajov správcu cez súbor služby, CA `root.crt`, `PGSERVICEFILE`, reštart,

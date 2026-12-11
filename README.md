@@ -22,11 +22,28 @@ Some functions require the corresponding Landnod PostgreSQL tables and permissio
 Only uploaded, checksum-verified packages are listed. Releases are manual and versioned per plugin.
 See [structure](docs/structure.md) and [current status](CURRENT.md). Updates are offered through QGIS, not installed unattended.
 
+## Automatická inštalácia a obnova — Linux / Windows
+
+Stiahnite jeden skript: [Linux](https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/qgis-project-v1.1.7/install-landnod-linux.sh) · [Windows](https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/qgis-project-v1.1.7/install-landnod-windows.ps1).
+Potrebujete nainštalovaný QGIS 4 a Python 3.9+ (Windows skript nájde aj Python z QGIS).
+
+Linux: `sh ./install-landnod-linux.sh`
+
+Windows PowerShell: `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\install-landnod-windows.ps1`
+
+Skript skontroluje existujúcu inštaláciu, pri potrebe ponúkne výber cesty a vyžiada vlastné DB údaje.
+Pripraví PostgreSQL službu `landnod`, TLS, používateľské premenné a samostatný QGIS profil,
+stiahne najnovší stabilný projekt a vytvorí spúšťač **Landnod QGIS**. Heslo sa predvolene neukladá.
+Opätovné spustenie aktualizuje/obnoví projekt; predchádzajúci pracovný projekt a DB konfiguráciu zálohuje.
+Pred obnovou zatvorte QGIS. `--check` iba skontroluje stav, `--configure` znovu vyžiada DB údaje.
+Pluginy sa inštalujú samostatne cez pripravený katalóg. Podrobný [postup a umiestnenie súborov](docs/project-installers.md).
+Vydanie 1.1.7 dopĺňa skripty; samotný QGZ zostáva obsahovo rovnaký ako 1.1.6.
+
 ## QGIS projekt a kompatibilné pluginy
 
 Focus Filter, Analyze Terrain a Share Layer Styles sú vydané ako **1.1.2**.
 Plotline je **1.0.2**, Polygonizer **1.0.1**. Zostava je overovaná s QGIS 4.4 a projektom po GIS migráciách 047/048.
-Stiahnite [QGIS projekt landnod.qgz 1.1.6](https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/qgis-project-v1.1.6/landnod.qgz).
+Stiahnite [QGIS projekt landnod.qgz 1.1.7](https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/qgis-project-v1.1.7/landnod.qgz).
 Písmo popisov je v premennej projektu `landnod_font` (Projekt > Vlastnosti > Premenné), predvolene `Libre Franklin`.
 Nainštalujte toto písmo, alebo premennú zmeňte na písmo, ktoré máte (napr. `Franklin Gothic Book`).
 Pred otvorením nastavte [pripojenie `landnod`](#nastavenie-pripojenia-landnod) podľa verejného návodu nižšie.
@@ -141,7 +158,7 @@ použite príslušný riadok diagnostiky nižšie. Pokračujte, až keď test oz
 
 ### 6. Otvorte projekt a nastavte miestne priečinky
 
-Otvorte stiahnutý [projekt landnod.qgz](https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/qgis-project-v1.1.6/landnod.qgz).
+Otvorte stiahnutý [projekt landnod.qgz](https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/qgis-project-v1.1.7/landnod.qgz).
 Ak si QGIS vypýta databázové heslo aj pri otváraní projektu, použite rovnaké vlastné prístupy.
 Projekt už obsahuje `service='landnod'`; nemusíte ho ručne prepájať po jednotlivých vrstvách.
 V nastaveniach **Focus → Nastavenia** vyberte vlastný miestny koreň priečinkov zákaziek.
