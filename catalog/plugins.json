@@ -69,20 +69,20 @@
   },
   "landnod_layer_styles": {
     "name": "Landnod Share Layer Styles",
-    "version": "1.1.2",
-    "file": "landnod_layer_styles-1.1.2.zip",
+    "version": "1.1.3",
+    "file": "landnod_layer_styles-1.1.3.zip",
     "package": "landnod_layer_styles",
     "experimental": false,
     "deprecated": false,
     "qgis_minimum_version": "4.0",
     "qgis_maximum_version": "4.99",
     "repository": "landnod-qgis-layer-styles",
-    "source_sha": "d7b29da444673fdaf5d0f49cdad95445b7389032",
-    "sha256": "d26baf22920bc892bcf215f16094e073eed2197ca35c9d9167b04bc734c61727",
+    "source_sha": "c1fe1a1a9c87f2c587853320a9b8527addf0c972",
+    "sha256": "509073d411c468a29277c5182e0deefc649b940dacb8ba39cab1a2afbf31b720",
     "description": "Shares layer styles between colleagues through the PostGIS layer_styles table.",
     "about": "Compares named PostGIS styles with public.layer_styles and offers sync on project load/save with conflict review.\nEach connection commits separately with concurrent-change detection; earlier commits remain if a later connection fails.\nHistory travels with the project; content digests reduce repeat reads. Keeps the latest 20 recovery snapshots. Uses project connections and QGIS Authentication Manager. Slovak interface.",
     "icon": "icons/landnod_layer_styles.svg",
-    "download_url": "https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_layer_styles-v1.1.2/landnod_layer_styles-1.1.2.zip"
+    "download_url": "https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/landnod_layer_styles-v1.1.3/landnod_layer_styles-1.1.3.zip"
   },
   "landnod_pricing_planning": {
     "name": "Landnod Pricing and Planning",
