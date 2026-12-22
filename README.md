@@ -24,7 +24,7 @@ See [structure](docs/structure.md) and [current status](CURRENT.md). Updates are
 
 ## Automatická inštalácia a obnova — Linux / Windows
 
-Stiahnite jeden skript: [Linux](https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/qgis-project-v1.1.7/install-landnod-linux.sh) · [Windows](https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/qgis-project-v1.1.7/install-landnod-windows.ps1).
+Stiahnite jeden skript: [Linux](https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/qgis-project-v1.1.8/install-landnod-linux.sh) · [Windows](https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/qgis-project-v1.1.8/install-landnod-windows.ps1).
 Potrebujete nainštalovaný QGIS 4 a Python 3.9+ (Windows skript nájde aj Python z QGIS).
 
 Linux: `sh ./install-landnod-linux.sh`
@@ -37,22 +37,22 @@ stiahne najnovší stabilný projekt a vytvorí spúšťač **Landnod QGIS**. He
 Opätovné spustenie aktualizuje/obnoví projekt; predchádzajúci pracovný projekt a DB konfiguráciu zálohuje.
 Pred obnovou zatvorte QGIS. `--check` iba skontroluje stav, `--configure` znovu vyžiada DB údaje.
 Pluginy sa inštalujú samostatne cez pripravený katalóg. Podrobný [postup a umiestnenie súborov](docs/project-installers.md).
-Vydanie 1.1.7 dopĺňa skripty; samotný QGZ zostáva obsahovo rovnaký ako 1.1.6.
+Projekt 1.1.8 používa na rozšírený výber zákazky Focus 1.1.4 bez vloženého Pythonu.
 
 ## QGIS projekt a kompatibilné pluginy
 
-Focus Filter, Analyze Terrain a Share Layer Styles sú vydané ako **1.1.2**.
+Focus Filter má verziu **1.1.4**, Analyze Terrain a Share Layer Styles majú verziu **1.1.3**.
 Plotline je **1.0.2**, Polygonizer **1.0.1**. Zostava je overovaná s QGIS 4.4 a projektom po GIS migráciách 047/048.
-Stiahnite [QGIS projekt landnod.qgz 1.1.7](https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/qgis-project-v1.1.7/landnod.qgz).
+Stiahnite [QGIS projekt landnod.qgz 1.1.8](https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/qgis-project-v1.1.8/landnod.qgz).
 Písmo popisov je v premennej projektu `landnod_font` (Projekt > Vlastnosti > Premenné), predvolene `Libre Franklin`.
 Nainštalujte toto písmo, alebo premennú zmeňte na písmo, ktoré máte (napr. `Franklin Gothic Book`).
 Pred otvorením nastavte [pripojenie `landnod`](#nastavenie-pripojenia-landnod) podľa verejného návodu nižšie.
 Zdrojový [repozitár projektu](https://github.com/landnod-dev/landnod-qgis) je súkromný; na tento návod a stiahnutie vydania ho nepotrebujete.
 
-**Pricing and Planning 1.1.1 je stále vo vývoji, veľmi experimentálny a nedokončený.**
+**Pricing and Planning 1.1.2 je stále vo vývoji, veľmi experimentálny a nedokončený.**
 V QGIS povoľte experimentálne pluginy. Ak máte staršie vydanie označené 2.0.1,
-nové používateľom zvolené číslo 1.1.1 vyžaduje manuálnu inštaláciu z
-[ZIPu vydania 1.1.1](https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/tag/landnod_pricing_planning-v1.1.1).
+nové používateľom zvolené číslo 1.1.2 vyžaduje manuálnu inštaláciu z
+[ZIPu vydania 1.1.2](https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/tag/landnod_pricing_planning-v1.1.2).
 QGIS ho neponúkne ako automatickú aktualizáciu 2.0.1. Databázové údaje zostávajú zachované.
 
 ## Nastavenie pripojenia `landnod`
@@ -158,7 +158,7 @@ použite príslušný riadok diagnostiky nižšie. Pokračujte, až keď test oz
 
 ### 6. Otvorte projekt a nastavte miestne priečinky
 
-Otvorte stiahnutý [projekt landnod.qgz](https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/qgis-project-v1.1.7/landnod.qgz).
+Otvorte stiahnutý [projekt landnod.qgz](https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/download/qgis-project-v1.1.8/landnod.qgz).
 Ak si QGIS vypýta databázové heslo aj pri otváraní projektu, použite rovnaké vlastné prístupy.
 Projekt už obsahuje `service='landnod'`; nemusíte ho ručne prepájať po jednotlivých vrstvách.
 V nastaveniach **Focus → Nastavenia** vyberte vlastný miestny koreň priečinkov zákaziek.

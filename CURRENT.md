@@ -1,5 +1,13 @@
 # Current distribution status
 
+## Projekt 1.1.8 a pluginy — 22. 12. 2026
+
+Projekt bez vloženého Pythonu vrátane histórie štýlov, s inštalátormi pre Linux a Windows.
+Focus 1.1.4 zabezpečuje výber projektu vo formulári. Plugin Share Layer Styles 1.1.3 pri ukladaní
+neopakuje upozornenie na už preskočené nezmenené rozdiely počas práce s projektom.
+Analyze Terrain 1.1.3 a experimentálny Pricing and Planning 1.1.2 dopĺňajú kontrolu závislostí.
+Plotline 1.0.2 a Polygonizer 1.0.1 zostávajú v katalógu bez zmeny.
+
 ## Projekt 1.1.7 — inštalácia a obnova — 11. 12. 2026
 
 Explicitné zadanie používateľa: samostatné Linux/Windows skripty publikované vedľa QGZ.

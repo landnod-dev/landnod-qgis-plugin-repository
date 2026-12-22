@@ -1,9 +1,9 @@
 # Inštalácia a obnova projektu Landnod
 
-Pre Linux a Windows sú vo [verejnom vydaní 1.1.7](https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/tag/qgis-project-v1.1.7)
+Pre Linux a Windows sú vo [verejnom vydaní 1.1.8](https://github.com/landnod-dev/landnod-qgis-plugin-repository/releases/tag/qgis-project-v1.1.8)
 vedľa `landnod.qgz` dva samostatné inštalátory. Každý obsahuje celý potrebný kód.
 Opätovné spustenie toho istého skriptu obnoví nastavenie a stiahne najnovší stabilný projekt.
-Verzia 1.1.7 dopĺňa distribúciu; QGZ má presne rovnaký obsah ako 1.1.6.
+Projekt 1.1.8 neobsahuje vložený Python. Na rozšírený výber zákazky použite Focus 1.1.4 alebo novší.
 
 ## Spustenie
 
